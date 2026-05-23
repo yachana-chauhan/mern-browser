@@ -45,11 +45,10 @@ const fileSchema = new mongoose.Schema<IFile>(
   { timestamps: true }
 );
 
-fileSchema.pre("save", function (next) {
+fileSchema.pre("save", async function () {
   if (this.type === "file" && !this.language) {
     this.language = detectLanguage(this.name);
   }
-  next();
 });
 
 fileSchema.index({ projectId: 1 });
