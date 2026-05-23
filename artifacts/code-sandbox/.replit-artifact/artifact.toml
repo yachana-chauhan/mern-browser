@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "CodeSandbox IDE"
+version = "1.0.0"
+id = "artifacts/code-sandbox"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 19919
+
+[services.development]
+run = "pnpm --filter @workspace/code-sandbox run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/code-sandbox", "run", "build" ]
+publicDir = "artifacts/code-sandbox/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "19919"
+BASE_PATH = "/"

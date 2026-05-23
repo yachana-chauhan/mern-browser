@@ -1,0 +1,267 @@
+Build a COMPLETE production-ready MERN Stack Browser-Based Coding Sandbox application similar to a lightweight VS Code clone.
+
+IMPORTANT:
+Generate FULL frontend + backend + MongoDB integration + deployment-ready structure in ONE project.
+
+Tech Stack:
+Frontend:
+- React.js (Vite)
+- Tailwind CSS
+- React Router DOM
+- Axios
+- Socket.io Client
+- Monaco Editor
+- React Hot Toast
+- Lucide React Icons
+
+Backend:
+- Node.js
+- Express.js
+- MongoDB + Mongoose
+- JWT Authentication
+- bcryptjs
+- Socket.io
+- dotenv
+- CORS
+
+Database:
+- MongoDB Atlas
+
+Project Goal:
+Create a browser-based IDE platform where users can:
+- Create projects
+- Create/edit/delete files and folders
+- Write code using Monaco Editor
+- Run live frontend previews
+- Persist projects in MongoDB
+- Sync updates in near real-time
+- Login/register securely
+
+====================================================
+CORE FEATURES
+====================================================
+
+1. Authentication System
+- Register/Login pages
+- JWT authentication
+- Protected routes
+- Store JWT token securely
+- Logout functionality
+
+2. Dashboard
+- Create new project
+- Search projects
+- Delete projects
+- Open previous projects
+- Show last updated time
+
+3. VS Code Style File Explorer
+- Sidebar file tree
+- Nested folders support
+- Create file/folder
+- Rename/delete functionality
+- Expand/collapse folders
+
+4. Monaco Editor Integration
+- Dark theme
+- Syntax highlighting
+- Auto-closing brackets
+- Multiple file tabs
+- Multi-language support:
+  - HTML
+  - CSS
+  - JavaScript
+  - JSON
+
+5. Live Preview System
+- iframe-based live preview
+- Instant update on code changes
+- Split-screen layout
+- Responsive preview panel
+
+6. MongoDB Persistence
+- Save projects automatically
+- Restore projects after refresh
+- Save file structure and code content
+- Auto-save every few seconds
+
+7. Real-Time Updates
+- Use Socket.io
+- Real-time sync between browser tabs
+- Show saving/saved indicator
+
+8. npm Package Simulation
+- Allow users to add npm package names
+- Store package list in database
+- Show installed packages section
+
+9. UI/UX Requirements
+- Professional dark theme
+- VS Code inspired layout
+- Smooth animations
+- Responsive design
+- Loading skeletons
+- Toast notifications
+- Modern buttons/cards
+- Elegant typography
+
+10. Backend Architecture
+Use clean MVC architecture:
+- controllers/
+- routes/
+- models/
+- middleware/
+- sockets/
+- config/
+
+11. REST API Requirements
+Create APIs for:
+- Authentication
+- Project CRUD
+- File CRUD
+- Auto-save
+- Project retrieval
+
+12. MongoDB Models
+Create models for:
+- User
+- Project
+- File
+- Folder
+
+13. Environment Variables
+Generate:
+Frontend:
+- VITE_API_URL
+
+Backend:
+- PORT
+- MONGO_URI
+- JWT_SECRET
+
+Include .env.example files.
+
+====================================================
+FOLDER STRUCTURE
+====================================================
+
+Generate full folder structure:
+
+mern-browser-sandbox/
+│
+├── client/
+│   ├── src/
+│   │   ├── components/
+│   │   ├── pages/
+│   │   ├── context/
+│   │   ├── services/
+│   │   ├── socket/
+│   │   ├── hooks/
+│   │   ├── layouts/
+│   │   ├── App.jsx
+│   │   └── main.jsx
+│   │
+│   ├── package.json
+│   └── tailwind.config.js
+│
+├── server/
+│   ├── controllers/
+│   ├── models/
+│   ├── routes/
+│   ├── middleware/
+│   ├── sockets/
+│   ├── config/
+│   ├── server.js
+│   └── package.json
+│
+├── README.md
+├── .gitignore
+└── .env.example
+
+====================================================
+IMPORTANT IMPLEMENTATION DETAILS
+====================================================
+
+- Use Context API for auth state
+- Use Axios interceptors
+- Use reusable React components
+- Use Tailwind utility classes
+- Add proper error handling
+- Add loading states
+- Add comments in important sections
+- Use async/await
+- Follow clean coding practices
+- Use modular architecture
+
+====================================================
+DEPLOYMENT
+====================================================
+
+Frontend:
+- Deploy-ready for Vercel
+
+Backend:
+- Deploy-ready for Render
+
+Database:
+- MongoDB Atlas
+
+Generate deployment instructions in README.
+
+====================================================
+README.md REQUIREMENTS
+====================================================
+
+Include:
+- Project overview
+- Features
+- Architecture explanation
+- AI usage explanation
+- Setup instructions
+- Deployment steps
+- Tech stack
+- Known limitations
+
+====================================================
+VIDEO WALKTHROUGH SUPPORT
+====================================================
+
+Generate the app in a way that allows easy demonstration of:
+- Authentication
+- File creation
+- Monaco editing
+- Live preview
+- MongoDB persistence
+- Real-time sync
+
+====================================================
+BONUS FEATURES
+====================================================
+
+If possible also add:
+- Theme switcher
+- Keyboard shortcuts
+- Recent files section
+- Download project as ZIP
+- Draggable editor panels
+
+====================================================
+IMPORTANT
+====================================================
+
+DO NOT:
+- Generate fake functionality
+- Leave placeholder code
+- Leave incomplete APIs
+- Use dummy buttons
+
+DO:
+- Generate working production-ready code
+- Ensure frontend and backend integration works
+- Ensure MongoDB persistence works
+- Ensure live preview works
+- Ensure Socket.io sync works
+- Generate all required package.json files
+- Generate complete setup instructions
+
+The application should look polished enough to impress internship evaluators and demonstrate strong MERN stack engineering skills, AI workflow integration, prompt engineering understanding, and full-stack architecture capabilities.
